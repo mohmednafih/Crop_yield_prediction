@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#b9e5e6"/>
+      <stop offset="1" stop-color="#f4efc6"/>
+    </linearGradient>
+    <linearGradient id="field" x2="0" y2="1">
+      <stop stop-color="#8fbd56"/>
+      <stop offset="1" stop-color="#397a39"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#b7dfc7"/>
+      <stop offset="1" stop-color="#65a88b"/>
+    </linearGradient>
+    <radialGradient id="sun">
+      <stop stop-color="#fff9d6"/>
+      <stop offset="1" stop-color="#f5d983"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <circle cx="1510" cy="170" r="82" fill="url(#sun)" opacity=".9"/>
+
+  <path d="M0 390 Q220 270 430 360 Q650 225 870 350 Q1090 230 1300 340 Q1540 210 1740 330 Q1840 285 1920 320 L1920 570 L0 570Z" fill="#8bb68a" opacity=".72"/>
+  <path d="M0 440 Q250 335 480 430 Q730 310 980 420 Q1220 325 1450 425 Q1700 320 1920 405 L1920 650 L0 650Z" fill="#679b62"/>
+
+  <path d="M0 510 Q340 430 650 500 Q960 390 1260 485 Q1590 400 1920 455 L1920 1080 L0 1080Z" fill="url(#field)"/>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M0 580 Q350 500 690 565 T1360 555 T1920 520" stroke="#d3c77a" stroke-width="24"/>
+    <path d="M0 595 Q350 515 690 580 T1360 570 T1920 535" stroke="url(#water)" stroke-width="10"/>
+    <path d="M0 690 Q380 600 760 665 T1500 650 T1920 615" stroke="#d3c77a" stroke-width="30"/>
+    <path d="M0 706 Q380 616 760 681 T1500 666 T1920 631" stroke="url(#water)" stroke-width="13"/>
+    <path d="M0 825 Q410 715 820 800 T1580 770 T1920 725" stroke="#d3c77a" stroke-width="38"/>
+    <path d="M0 844 Q410 734 820 819 T1580 789 T1920 744" stroke="url(#water)" stroke-width="16"/>
+    <path d="M0 1000 Q470 850 900 965 T1630 915 T1920 870" stroke="#c8b96c" stroke-width="48"/>
+    <path d="M0 1021 Q470 871 900 986 T1630 936 T1920 891" stroke="url(#water)" stroke-width="20"/>
+  </g>
+
+  <g fill="none" stroke="#39763a" stroke-width="9" stroke-linecap="round" opacity=".82">
+    <path d="M140 870 Q126 815 94 785 M140 870 Q144 806 166 766 M140 870 Q177 825 207 809"/>
+    <path d="M340 840 Q315 784 287 756 M340 840 Q345 778 368 739 M340 840 Q385 797 412 783"/>
+    <path d="M590 815 Q563 752 536 727 M590 815 Q594 745 619 702 M590 815 Q633 770 664 754"/>
+    <path d="M840 790 Q810 723 780 698 M840 790 Q846 715 872 672 M840 790 Q884 744 914 728"/>
+    <path d="M1090 785 Q1063 716 1031 692 M1090 785 Q1096 711 1121 667 M1090 785 Q1135 739 1165 722"/>
+    <path d="M1340 790 Q1313 724 1281 699 M1340 790 Q1346 720 1371 676 M1340 790 Q1385 746 1415 729"/>
+    <path d="M1585 820 Q1558 759 1528 735 M1585 820 Q1591 752 1615 710 M1585 820 Q1630 777 1661 761"/>
+    <path d="M1800 845 Q1775 793 1746 769 M1800 845 Q1806 782 1830 745 M1800 845 Q1840 807 1871 791"/>
+  </g>
+
+  <g fill="none" stroke="#f4efc6" stroke-width="5" stroke-linecap="round" opacity=".55">
+    <path d="M90 624 Q260 584 430 610"/>
+    <path d="M1110 653 Q1320 615 1510 635"/>
+    <path d="M300 744 Q500 695 670 723"/>
+    <path d="M1280 735 Q1490 690 1700 712"/>
+    <path d="M670 902 Q850 856 1030 890"/>
+    <path d="M1510 970 Q1680 927 1840 937"/>
+  </g>
+</svg>
